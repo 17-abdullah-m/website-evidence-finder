@@ -1,0 +1,18 @@
+{
+  "slug": "evidence-finder",
+  "name": "Website Evidence Finder",
+  "goal": "Search supplied page excerpts and return sentences with their source paths.",
+  "input": {
+    "query": "cotton filter",
+    "pages": {
+      "/care": "Wash the cotton filter weekly. Air dry before use.",
+      "/shipping": "Dispatch takes two days."
+    }
+  },
+  "alternative": {
+    "query": "dispatch"
+  },
+  "tool": "Retrieve matching sentences",
+  "sector": "Research",
+  "columns": {}
+}
